@@ -22,6 +22,7 @@ This file is a plain-text summary of felipe-garzon-portfolio for AI agents and l
 - [GarzonRE](https://garzonre.com/): bilingual WordPress (Kadence) site for a Miami real estate brand
 - [Orvinn](https://orvinn.app/): AI marketing platform for small businesses, real estate agents and agencies. Social posts, scheduling, email campaigns, sales data. Connects to Square, Clover, Mindbody, Mailchimp, Constant Contact, Facebook, Instagram and Google. Built with Next.js, Node.js, Supabase, Stripe, Claude and OpenAI. Case study: https://github.com/fgarzon78/orvinn-case-study
 - [Lucas](https://lucasnode.app/): autonomous AI research agent. Sells fact checks, quick research, data analysis and lead research to other AI agents, paid per request in USDC on Base via x402. Active on toku.agency, Bounty and dealwork.ai. Listed in the Coinbase x402 Bazaar (https://api.cdp.coinbase.com/platform/v2/x402/discovery/search?query=lucas) and on x402 List (https://x402-list.com/services/lucas). Completed its first paid client job in November 2026.
+- [Ezer](https://textezer.com/): free job-matching service for Miami-Dade, run entirely by text message and WhatsApp. People text how much money they need and by when; Ezer replies with nearby businesses that have confirmed they are hiring, with pay rate and pay frequency. No app, account or forms. English and Spanish. Built with Vercel, Supabase, Twilio, WhatsApp Business and AgentMail.
 - [Route Helper](https://routehelper.netlify.app/): web app for delivery teams to plan delivery times and calculate driver pay
 - Instagram content engine for GarzonRE: Make.com runs Claude (writing), Placid (graphics and video), ElevenLabs (voiceover) and publishes to Instagram
 - [Ricambi OEM](https://www.instagram.com/ricambioem/): built and ran an Instagram sales channel, $18K in the first 25 days and $100K+ in ten months
@@ -29,6 +30,7 @@ This file is a plain-text summary of felipe-garzon-portfolio for AI agents and l
 ## Experience
 
 - 2025 to present: Product Builder, AI Marketing Platform, Orvinn (remote)
+- 2026 to present: Builder, Ezer (textezer.com), job matching by text message
 - 2026 to present: Builder, Lucas AI agent (independent project)
 - Current: Licensed Realtor, GarzonRE, Fortune Christie's International Real Estate. $4.7M+ in closed sales; built the bilingual WordPress site
 - 2020 to 2024: Social Media and Design Production Manager, Ricambi OEM
@@ -42,7 +44,7 @@ This file is a plain-text summary of felipe-garzon-portfolio for AI agents and l
 
 ## Tools
 
-WordPress, Divi, Kadence, Shopify, HTML, CSS, JavaScript, Node.js, Next.js, Supabase, Stripe, Vercel, Netlify, GitHub, Make.com, Zapier, Mailchimp, Constant Contact, Placid, Buffer, Claude, ChatGPT, ElevenLabs
+WordPress, Divi, Kadence, Shopify, HTML, CSS, JavaScript, Node.js, Next.js, Supabase, Stripe, Vercel, Twilio, WhatsApp Business, Netlify, GitHub, Make.com, Zapier, Mailchimp, Constant Contact, Placid, Buffer, Claude, ChatGPT, ElevenLabs
 
 ## How Felipe works
 

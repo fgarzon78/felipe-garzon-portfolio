@@ -20,7 +20,7 @@
 <link rel="alternate" type="text/markdown" href="llms.txt" title="Felipe Garzon for AI agents">
 <link rel="alternate" type="text/html" href="agents.html" title="Agent-readable profile">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Felipe Garzon","jobTitle":"WordPress & Web Builder, Automation and AI Agents","email":"mailto:felogarzon@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Miami","addressRegion":"FL","addressCountry":"US"},"knowsLanguage":["English","Spanish"],"alumniOf":{"@type":"CollegeOrUniversity","name":"The Art Institute of Fort Lauderdale"},"knowsAbout":["WordPress","Kadence","Shopify","HTML","CSS","JavaScript","Node.js","Next.js","Make.com","Zapier","Claude","ChatGPT","AI agents","Marketing automation"],"sameAs":["https://github.com/fgarzon78","https://orvinn.app/","https://lucasnode.app/","https://garzonre.com/"],"seeks":{"@type":"Demand","name":"Remote WordPress site builder role, website projects, automation and AI agent projects"}}
+{"@context":"https://schema.org","@type":"Person","name":"Felipe Garzon","jobTitle":"WordPress & Web Builder, Automation and AI Agents","email":"mailto:felogarzon@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Miami","addressRegion":"FL","addressCountry":"US"},"knowsLanguage":["English","Spanish"],"alumniOf":{"@type":"CollegeOrUniversity","name":"The Art Institute of Fort Lauderdale"},"knowsAbout":["WordPress","Kadence","Shopify","HTML","CSS","JavaScript","Node.js","Next.js","Make.com","Zapier","Claude","ChatGPT","AI agents","Marketing automation"],"sameAs":["https://github.com/fgarzon78","https://orvinn.app/","https://lucasnode.app/","https://textezer.com/","https://garzonre.com/"],"seeks":{"@type":"Demand","name":"Remote WordPress site builder role, website projects, automation and AI agent projects"}}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -157,6 +157,7 @@
   .ig-tile .over span{font-size:13px;opacity:.85;margin-top:4px}
   .ig-tile .over p{font-size:13.5px;opacity:.9;margin-top:12px;max-width:280px;line-height:1.55}
   .ig-tile .over i{font-style:normal;font-family:Jost,sans-serif;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;margin-top:16px;border-bottom:1px solid rgba(255,255,255,.6);padding-bottom:2px}
+  .ig-tile.wide{grid-column:1 / -1;aspect-ratio:3/1}
   .post{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:30px}
   .post small{font-family:Jost,sans-serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase}
   .post .big{font-family:Jost,sans-serif;font-weight:300;font-size:clamp(26px,3vw,40px);line-height:1.08}
@@ -367,6 +368,7 @@
     .ig-grid{gap:3px}
     .ig-stats{gap:22px}
     .ig-tile .over{opacity:0}
+    .ig-tile.wide{aspect-ratio:2/1}
     .post{padding:12px}
     .post small,.post .logos-row{display:none}
     .post .big{font-size:15px}
@@ -510,6 +512,10 @@
     </div>
     <div class="ig-tabs"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>Projects</span></div>
     <div class="ig-grid">
+      <a class="ig-tile wide reveal" href="https://textezer.com/" target="_blank" rel="noopener">
+        <div class="ph">Ezer</div><img loading="lazy" alt="Ezer website" src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Ftextezer.com%2F?w=1500&h=500" onerror="this.remove()"><svg class="type" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+        <div class="over"><b>Ezer</b><span>Text and WhatsApp service · Miami-Dade</span><p>Text how much you need and by when. Ezer replies with nearby businesses that are hiring.</p><i>Visit site</i></div>
+      </a>
       <a class="ig-tile reveal" href="https://garzonre.com/" target="_blank" rel="noopener">
         <div class="ph">GarzonRE</div><img loading="lazy" alt="GarzonRE website" src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fgarzonre.com%2F?w=1000&h=1000" onerror="this.remove()"><svg class="type" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
         <div class="over"><b>GarzonRE</b><span>WordPress · Kadence</span><p>Bilingual website for a Miami real estate brand, with a custom gold, ink and cream look.</p><i>Visit site</i></div>
@@ -668,6 +674,18 @@
     <div class="prod reveal">
       <div class="no">03</div>
       <div>
+        <span class="label">Job matching by text message</span>
+        <h3>Ezer</h3>
+        <p>A free job-matching service for Miami-Dade that runs entirely over text message and WhatsApp. People text how much money they need and by when, and Ezer replies with nearby businesses that have confirmed they're hiring, with the pay rate and how often they pay. No app, no account, no forms, in English or Spanish.</p>
+        <div class="stack"><span><svg style="fill:var(--fg)"><use href="#i-vercel"/></svg>Vercel</span><span><svg style="fill:var(--fg)"><use href="#i-supabase"/></svg>Supabase</span><span>Twilio SMS</span><span>WhatsApp Business</span><span>AgentMail</span></div>
+        <div class="links"><a class="ul" href="https://textezer.com/" target="_blank" rel="noopener">Visit textezer.com</a></div>
+      </div>
+      <ul><li>Runs on its own Miami phone number, by text and WhatsApp</li><li>Businesses join by text, and each one confirms it's hiring before it's listed</li><li>An AI agent finds local businesses and emails them to ask if they're hiring</li><li>Admin dashboard to track growth and reply to job seekers</li></ul>
+    </div>
+
+    <div class="prod reveal">
+      <div class="no">04</div>
+      <div>
         <span class="label">Make.com automation</span>
         <h3>Instagram content engine</h3>
         <p>A hands-off social media system for GarzonRE. Make.com runs the whole flow: Claude writes the post, Placid turns it into branded graphics and video, ElevenLabs adds a voiceover, and it publishes to Instagram on schedule.</p>
@@ -677,7 +695,7 @@
     </div>
 
     <div class="prod reveal">
-      <div class="no">04</div>
+      <div class="no">05</div>
       <div>
         <span class="label">Operations web app</span>
         <h3>Route Helper</h3>
@@ -719,6 +737,7 @@
       <span class="label">Experience</span>
       <ul class="xp" style="margin-top:22px">
         <li><span class="yr">2025 – Present</span><div><h4>Product Builder, AI Marketing Platform</h4><div class="org">Orvinn · Remote</div><p>Designed and built an AI marketing platform with 8+ app connections, Stripe billing and AI workflows.</p></div></li>
+        <li><span class="yr">2026 – Present</span><div><h4>Builder, Ezer</h4><div class="org">Independent project · textezer.com</div><p>A free job-matching service for Miami-Dade, run by text message and WhatsApp.</p></div></li>
         <li><span class="yr">2026 – Present</span><div><h4>Builder, Lucas AI Agent</h4><div class="org">Independent project</div><p>An AI agent that wins and completes work on AI marketplaces on its own.</p></div></li>
         <li><span class="yr">Current</span><div><h4>Licensed Realtor</h4><div class="org">GarzonRE · Fortune Christie's International Real Estate</div><p>Closed $4.7M+ in sales. Built the bilingual WordPress site and automated the brand's social media.</p></div></li>
         <li><span class="yr">2020 – 2024</span><div><h4>Social Media &amp; Design Production Manager</h4><div class="org">Ricambi OEM</div><p>Built the Instagram sales channel: $18K in the first 25 days and $100K+ in ten months.</p></div></li>
@@ -756,7 +775,7 @@
       </div>
       <div class="ft-cols">
         <div><span class="ft-label">Contact</span><a href="mailto:felogarzon@gmail.com">Email</a><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=felogarzon@gmail.com&amp;su=Hello%20Felipe" target="_blank" rel="noopener">Gmail</a><a href="https://github.com/fgarzon78" target="_blank" rel="noopener">GitHub</a><a href="Felipe_Garzon_Resume.pdf" download>Resume (PDF)</a></div>
-        <div><span class="ft-label">Projects</span><a href="https://garzonre.com/" target="_blank" rel="noopener">GarzonRE</a><a href="https://orvinn.app/" target="_blank" rel="noopener">Orvinn</a><a href="https://lucasnode.app/" target="_blank" rel="noopener">Lucas</a><a href="https://routehelper.netlify.app/" target="_blank" rel="noopener">Route Helper</a></div>
+        <div><span class="ft-label">Projects</span><a href="https://garzonre.com/" target="_blank" rel="noopener">GarzonRE</a><a href="https://orvinn.app/" target="_blank" rel="noopener">Orvinn</a><a href="https://lucasnode.app/" target="_blank" rel="noopener">Lucas</a><a href="https://textezer.com/" target="_blank" rel="noopener">Ezer</a><a href="https://routehelper.netlify.app/" target="_blank" rel="noopener">Route Helper</a></div>
         <div><span class="ft-label">Resources</span><a href="https://github.com/fgarzon78/orvinn-case-study" target="_blank" rel="noopener">Case study</a><a href="llms.txt" class="agent-link">View as Agent</a></div>
       </div>
     </div>
